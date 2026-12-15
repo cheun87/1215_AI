@@ -1,0 +1,7 @@
+{
+  "출처": "2022년 원본(태그 legacy-start)이 실제로 낸 출력",
+  "legacy-start": "8ffc78e85316bf5740eb689dbedebd2aa25a0e9b",
+  "python": "3.10.22",
+  "wagtail": "2.16.3",
+  "django": "4.0.10"
+}

@@ -1,0 +1,17 @@
+{
+  "bug": null,
+  "value": {
+    "제출_수_전후": [
+      1,
+      2
+    ],
+    "목록_status": 200,
+    "제출값이_보이는_줄": [
+      "Legacy subject",
+      "Legacy Person",
+      "person@example.com",
+      "Question",
+      "Legacy body text."
+    ]
+  }
+}

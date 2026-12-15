@@ -1,0 +1,25 @@
+{
+  "bug": "번호 링크가 ?page=&page=2 꼴이다(정의되지 않은 query_string). 뒤의 값이 이겨 동작은 한다.",
+  "value": {
+    "(없음)": [
+      [
+        "2",
+        "?page=&page=2"
+      ],
+      [
+        "next",
+        "?page=2"
+      ]
+    ],
+    "?page=2": [
+      [
+        "previous",
+        "?page=1"
+      ],
+      [
+        "1",
+        "?page=&page=1"
+      ]
+    ]
+  }
+}

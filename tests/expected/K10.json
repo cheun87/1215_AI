@@ -1,0 +1,79 @@
+{
+  "bug": null,
+  "value": {
+    "빵_목록": {
+      "활성": [
+        "Breads",
+        "Breads",
+        "1 (current)"
+      ],
+      "브레드크럼": {
+        "text": [
+          "Home",
+          "Breads"
+        ],
+        "links": [
+          [
+            "Home",
+            "/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "빵_상세": {
+      "활성": [
+        "Breads",
+        "Anadama"
+      ],
+      "브레드크럼": {
+        "text": [
+          "Home",
+          "Breads",
+          "Anadama"
+        ],
+        "links": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Breads",
+            "/breads/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "매장_상세": {
+      "활성": [
+        "Locations",
+        "Hof"
+      ],
+      "브레드크럼": {
+        "text": [
+          "Home",
+          "Locations",
+          "Hof"
+        ],
+        "links": [
+          [
+            "Home",
+            "/"
+          ],
+          [
+            "Locations",
+            "/locations/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    }
+  }
+}

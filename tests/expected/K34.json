@@ -1,0 +1,254 @@
+{
+  "bug": null,
+  "value": {
+    "?q=searchable": {
+      "status": 200,
+      "화면": {
+        "text": [
+          "Search results",
+          "You searched for “searchable”",
+          "Blog post: Legacy searchable post 01",
+          "Blog post: Legacy searchable post 02",
+          "Blog post: Legacy searchable post 03",
+          "Blog post: Legacy searchable post 04",
+          "Blog post: Legacy searchable post 05",
+          "Blog post: Legacy searchable post 06",
+          "Blog post: Legacy searchable post 07",
+          "Blog post: Legacy searchable post 08",
+          "Blog post: Legacy searchable post 09",
+          "Blog post: Legacy searchable post 10"
+        ],
+        "links": [
+          [
+            "Legacy searchable post 01",
+            "/blog/legacy-searchable-post-01/"
+          ],
+          [
+            "Legacy searchable post 02",
+            "/blog/legacy-searchable-post-02/"
+          ],
+          [
+            "Legacy searchable post 03",
+            "/blog/legacy-searchable-post-03/"
+          ],
+          [
+            "Legacy searchable post 04",
+            "/blog/legacy-searchable-post-04/"
+          ],
+          [
+            "Legacy searchable post 05",
+            "/blog/legacy-searchable-post-05/"
+          ],
+          [
+            "Legacy searchable post 06",
+            "/blog/legacy-searchable-post-06/"
+          ],
+          [
+            "Legacy searchable post 07",
+            "/blog/legacy-searchable-post-07/"
+          ],
+          [
+            "Legacy searchable post 08",
+            "/blog/legacy-searchable-post-08/"
+          ],
+          [
+            "Legacy searchable post 09",
+            "/blog/legacy-searchable-post-09/"
+          ],
+          [
+            "Legacy searchable post 10",
+            "/blog/legacy-searchable-post-10/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "?q=searchable&page=1": {
+      "status": 200,
+      "화면": {
+        "text": [
+          "Search results",
+          "You searched for “searchable”",
+          "Blog post: Legacy searchable post 01",
+          "Blog post: Legacy searchable post 02",
+          "Blog post: Legacy searchable post 03",
+          "Blog post: Legacy searchable post 04",
+          "Blog post: Legacy searchable post 05",
+          "Blog post: Legacy searchable post 06",
+          "Blog post: Legacy searchable post 07",
+          "Blog post: Legacy searchable post 08",
+          "Blog post: Legacy searchable post 09",
+          "Blog post: Legacy searchable post 10"
+        ],
+        "links": [
+          [
+            "Legacy searchable post 01",
+            "/blog/legacy-searchable-post-01/"
+          ],
+          [
+            "Legacy searchable post 02",
+            "/blog/legacy-searchable-post-02/"
+          ],
+          [
+            "Legacy searchable post 03",
+            "/blog/legacy-searchable-post-03/"
+          ],
+          [
+            "Legacy searchable post 04",
+            "/blog/legacy-searchable-post-04/"
+          ],
+          [
+            "Legacy searchable post 05",
+            "/blog/legacy-searchable-post-05/"
+          ],
+          [
+            "Legacy searchable post 06",
+            "/blog/legacy-searchable-post-06/"
+          ],
+          [
+            "Legacy searchable post 07",
+            "/blog/legacy-searchable-post-07/"
+          ],
+          [
+            "Legacy searchable post 08",
+            "/blog/legacy-searchable-post-08/"
+          ],
+          [
+            "Legacy searchable post 09",
+            "/blog/legacy-searchable-post-09/"
+          ],
+          [
+            "Legacy searchable post 10",
+            "/blog/legacy-searchable-post-10/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "?q=searchable&page=2": {
+      "status": 200,
+      "화면": {
+        "text": [
+          "Search results",
+          "You searched for “searchable”",
+          "Blog post: Legacy searchable post 11"
+        ],
+        "links": [
+          [
+            "Legacy searchable post 11",
+            "/blog/legacy-searchable-post-11/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "?q=searchable&page=99": {
+      "status": 200,
+      "화면": {
+        "text": [
+          "Search results",
+          "You searched for “searchable”",
+          "Blog post: Legacy searchable post 11"
+        ],
+        "links": [
+          [
+            "Legacy searchable post 11",
+            "/blog/legacy-searchable-post-11/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "?q=searchable&page=abc": {
+      "status": 200,
+      "화면": {
+        "text": [
+          "Search results",
+          "You searched for “searchable”",
+          "Blog post: Legacy searchable post 01",
+          "Blog post: Legacy searchable post 02",
+          "Blog post: Legacy searchable post 03",
+          "Blog post: Legacy searchable post 04",
+          "Blog post: Legacy searchable post 05",
+          "Blog post: Legacy searchable post 06",
+          "Blog post: Legacy searchable post 07",
+          "Blog post: Legacy searchable post 08",
+          "Blog post: Legacy searchable post 09",
+          "Blog post: Legacy searchable post 10"
+        ],
+        "links": [
+          [
+            "Legacy searchable post 01",
+            "/blog/legacy-searchable-post-01/"
+          ],
+          [
+            "Legacy searchable post 02",
+            "/blog/legacy-searchable-post-02/"
+          ],
+          [
+            "Legacy searchable post 03",
+            "/blog/legacy-searchable-post-03/"
+          ],
+          [
+            "Legacy searchable post 04",
+            "/blog/legacy-searchable-post-04/"
+          ],
+          [
+            "Legacy searchable post 05",
+            "/blog/legacy-searchable-post-05/"
+          ],
+          [
+            "Legacy searchable post 06",
+            "/blog/legacy-searchable-post-06/"
+          ],
+          [
+            "Legacy searchable post 07",
+            "/blog/legacy-searchable-post-07/"
+          ],
+          [
+            "Legacy searchable post 08",
+            "/blog/legacy-searchable-post-08/"
+          ],
+          [
+            "Legacy searchable post 09",
+            "/blog/legacy-searchable-post-09/"
+          ],
+          [
+            "Legacy searchable post 10",
+            "/blog/legacy-searchable-post-10/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "?q=searchable&page=0": {
+      "status": 200,
+      "화면": {
+        "text": [
+          "Search results",
+          "You searched for “searchable”",
+          "Blog post: Legacy searchable post 11"
+        ],
+        "links": [
+          [
+            "Legacy searchable post 11",
+            "/blog/legacy-searchable-post-11/"
+          ]
+        ],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "bug": null,
+  "value": {
+    "status": 200,
+    "화면": {
+      "text": [
+        "Contact Us",
+        "Thanks!",
+        "We've received your message and will get back to you shortly."
+      ],
+      "links": [],
+      "images": [],
+      "fields": [],
+      "forms": []
+    }
+  }
+}

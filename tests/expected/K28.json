@@ -1,0 +1,63 @@
+{
+  "bug": null,
+  "value": {
+    "64.144018, -21.950953": "통과",
+    "64.1,-21.9": "통과",
+    "-12": [
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ],
+      [
+        "invalid_lat_long"
+      ]
+    ],
+    "abc": [
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ],
+      [
+        "invalid_lat_long"
+      ]
+    ],
+    "64.1;-21.9": [
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ],
+      [
+        "invalid_lat_long"
+      ]
+    ],
+    "64.1,": [
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ],
+      [
+        "invalid_lat_long"
+      ]
+    ],
+    " 64.1,-21.9": [
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ],
+      [
+        "invalid_lat_long"
+      ]
+    ],
+    "64.1,-21.9 ": [
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ],
+      [
+        "invalid_lat_long"
+      ]
+    ],
+    "1.5,2.5,3.5": [
+      [
+        "Lat Long must be a comma-separated numeric lat and long"
+      ],
+      [
+        "invalid_lat_long"
+      ]
+    ]
+  }
+}

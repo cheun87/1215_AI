@@ -1,0 +1,30 @@
+{
+  "bug": null,
+  "value": {
+    "편집자에게만_보이는_글": [
+      "View Wagtail quick actions",
+      "Go to Wagtail admin",
+      "Show in Explorer",
+      "Edit this page",
+      "Add a child page"
+    ],
+    "편집자에게만_보이는_링크": [
+      [
+        "Go to Wagtail admin",
+        "/admin/"
+      ],
+      [
+        "Show in Explorer",
+        "/admin/pages/1/"
+      ],
+      [
+        "Edit this page",
+        "/admin/pages/60/edit/"
+      ],
+      [
+        "Add a child page",
+        "/admin/pages/60/add_subpage/"
+      ]
+    ]
+  }
+}

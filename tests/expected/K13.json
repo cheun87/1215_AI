@@ -1,0 +1,97 @@
+{
+  "bug": null,
+  "value": {
+    "정적_파일_찾기": {
+      "/static/css/bootstrap.min.css": true,
+      "/static/css/font-alegreya.css": true,
+      "/static/css/font-lato.css": true,
+      "/static/css/font-lora.css": true,
+      "/static/css/font-open-sans.css": true,
+      "/static/css/main.css": true,
+      "/static/js/bootstrap.min.js": true,
+      "/static/js/jquery-1.12.4.min.js": true,
+      "/static/wagtailfontawesome/css/fontawesome.css": true
+    },
+    "홈_이미지": [
+      [
+        "Misc Breads",
+        "/media/images/Breads_1.2e16d0ba.fill-200x200-c100.jpg"
+      ],
+      [
+        "Anadama_bread",
+        "/media/images/Anadama_bread_1.2e16d0ba.fill-180x140-c100.jpg"
+      ],
+      [
+        "Bunanpankatori",
+        "/media/images/Bean-jam-bunanpankatori-cityj.2e16d0ba.fill-180x140-c100.jpg"
+      ],
+      [
+        "Appam",
+        "/media/images/Appam_served_with_Coconut_Mil.2e16d0ba.fill-180x140-c100.jpg"
+      ],
+      [
+        "Arepa",
+        "/media/images/Arepa_asada.2e16d0ba.fill-180x140-c100.jpg"
+      ],
+      [
+        "Glacier descending near Hof",
+        "/media/images/hof-cornell-university-filter.df5c97ba.fill-430x210-c100.jpg"
+      ],
+      [
+        "Image by Sverrir Thorolfsson",
+        "/media/images/reykjavik-sverrir-thorolfsson.2e16d0ba.fill-430x210-c100.jpg"
+      ],
+      [
+        "Old buildings above Vik",
+        "/media/images/vik.2e16d0ba.fill-430x210-c100.jpg"
+      ],
+      [
+        "Yeast",
+        "/media/images/yeast.2e16d0ba.fill-430x254-c100.jpg"
+      ],
+      [
+        "Bedouins",
+        "/media/images/Bedouins_making_bread.2e16d0ba.fill-430x254-c100.jpg"
+      ],
+      [
+        "Ølandshvedebrød",
+        "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-430x254-c100.jpg"
+      ],
+      [
+        "Baking Soda",
+        "/media/images/bakingsoda.2e16d0ba.fill-430x254-c100.jpg"
+      ],
+      [
+        "Sandwich Bread",
+        "/media/images/sliced.2e16d0ba.fill-430x254-c100.jpg"
+      ],
+      [
+        "Boston Cream Pie",
+        "/media/images/bostoncream.2e16d0ba.fill-430x254-c100.jpg"
+      ]
+    ],
+    "렌디션": [
+      [
+        "Roberta Johnson",
+        100,
+        100,
+        "images/roberta_johnson.2e16d0ba.fill-100x100.jpg",
+        true
+      ],
+      [
+        "Breads 1",
+        100,
+        100,
+        "images/breads1.2e16d0ba.fill-100x100.jpg",
+        true
+      ],
+      [
+        "Breads 2",
+        100,
+        100,
+        "images/breads2.2e16d0ba.fill-100x100.jpg",
+        true
+      ]
+    ]
+  }
+}

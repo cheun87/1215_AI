@@ -1,0 +1,53 @@
+{
+  "bug": null,
+  "value": {
+    "akranes": {
+      "lat": "64.3214253",
+      "long": "-22.0674947",
+      "key": "AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw",
+      "화면에_위도": true,
+      "화면에_경도": true,
+      "화면에_키": true
+    },
+    "hofn": {
+      "lat": "64.2518583",
+      "long": "-15.2037097",
+      "key": "AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw",
+      "화면에_위도": true,
+      "화면에_경도": true,
+      "화면에_키": true
+    },
+    "london": {
+      "lat": "63.419061",
+      "long": "-19.0064982",
+      "key": "AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw",
+      "화면에_위도": true,
+      "화면에_경도": true,
+      "화면에_키": true
+    },
+    "new-york": {
+      "lat": "63.9095213",
+      "long": "-16.7093877",
+      "key": "AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw",
+      "화면에_위도": true,
+      "화면에_경도": true,
+      "화면에_키": true
+    },
+    "reykjavik": {
+      "lat": "64.144018",
+      "long": " -21.950953",
+      "key": "AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw",
+      "화면에_위도": true,
+      "화면에_경도": true,
+      "화면에_키": true
+    },
+    "wellington": {
+      "lat": "63.9375899",
+      "long": " -21.0419085",
+      "key": "AIzaSyD31CT9P9KxvNUJOwDq2kcFEIG8ADgaFgw",
+      "화면에_위도": true,
+      "화면에_경도": true,
+      "화면에_키": true
+    }
+  }
+}

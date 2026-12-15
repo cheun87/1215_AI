@@ -1,0 +1,153 @@
+{
+  "bug": null,
+  "value": {
+    "breads.BreadPage": {
+      "부모": [
+        "breads.BreadsIndexPage"
+      ],
+      "자식": [
+        "base.FormPage",
+        "base.GalleryPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "blog.BlogIndexPage",
+        "breads.BreadsIndexPage",
+        "locations.LocationsIndexPage",
+        "wagtailcore.Page"
+      ]
+    },
+    "breads.BreadsIndexPage": {
+      "부모": [
+        "base.FormPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "breads.BreadPage",
+        "locations.LocationPage",
+        "wagtailcore.Page"
+      ],
+      "자식": [
+        "breads.BreadPage"
+      ]
+    },
+    "blog.BlogPage": {
+      "부모": [
+        "blog.BlogIndexPage"
+      ],
+      "자식": []
+    },
+    "blog.BlogIndexPage": {
+      "부모": [
+        "base.FormPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "breads.BreadPage",
+        "locations.LocationPage",
+        "wagtailcore.Page"
+      ],
+      "자식": [
+        "blog.BlogPage"
+      ]
+    },
+    "locations.LocationPage": {
+      "부모": [
+        "locations.LocationsIndexPage"
+      ],
+      "자식": [
+        "base.FormPage",
+        "base.GalleryPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "blog.BlogIndexPage",
+        "breads.BreadsIndexPage",
+        "locations.LocationsIndexPage",
+        "wagtailcore.Page"
+      ]
+    },
+    "locations.LocationsIndexPage": {
+      "부모": [
+        "base.FormPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "breads.BreadPage",
+        "locations.LocationPage",
+        "wagtailcore.Page"
+      ],
+      "자식": [
+        "locations.LocationPage"
+      ]
+    },
+    "base.StandardPage": {
+      "부모": [
+        "base.FormPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "breads.BreadPage",
+        "locations.LocationPage",
+        "wagtailcore.Page"
+      ],
+      "자식": [
+        "base.FormPage",
+        "base.GalleryPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "blog.BlogIndexPage",
+        "breads.BreadsIndexPage",
+        "locations.LocationsIndexPage",
+        "wagtailcore.Page"
+      ]
+    },
+    "base.HomePage": {
+      "부모": [
+        "base.FormPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "breads.BreadPage",
+        "locations.LocationPage",
+        "wagtailcore.Page"
+      ],
+      "자식": [
+        "base.FormPage",
+        "base.GalleryPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "blog.BlogIndexPage",
+        "breads.BreadsIndexPage",
+        "locations.LocationsIndexPage",
+        "wagtailcore.Page"
+      ]
+    },
+    "base.FormPage": {
+      "부모": [
+        "base.FormPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "breads.BreadPage",
+        "locations.LocationPage",
+        "wagtailcore.Page"
+      ],
+      "자식": [
+        "base.FormPage",
+        "base.GalleryPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "blog.BlogIndexPage",
+        "breads.BreadsIndexPage",
+        "locations.LocationsIndexPage",
+        "wagtailcore.Page"
+      ]
+    },
+    "base.GalleryPage": {
+      "부모": [
+        "base.FormPage",
+        "base.HomePage",
+        "base.StandardPage",
+        "breads.BreadPage",
+        "locations.LocationPage",
+        "wagtailcore.Page"
+      ],
+      "자식": []
+    },
+    "빵을_빵목록_아래": true,
+    "빵을_홈_아래": false
+  }
+}

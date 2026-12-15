@@ -1,0 +1,34 @@
+{
+  "bug": "공백만 있는 검색어(?q=%20)는 서버 오류(500)가 난다(search/views.py, 데이터베이스 검색 백엔드).",
+  "value": {
+    "주소만": {
+      "status": 200,
+      "화면": {
+        "text": [
+          "Search results",
+          "You didn’t search for anything!"
+        ],
+        "links": [],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "q=빈칸": {
+      "status": 200,
+      "화면": {
+        "text": [
+          "Search results",
+          "You didn’t search for anything!"
+        ],
+        "links": [],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "q=공백": {
+      "status": 500
+    }
+  }
+}

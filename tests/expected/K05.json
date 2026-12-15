@@ -1,0 +1,9 @@
+{
+  "bug": null,
+  "value": {
+    "pages": "/api/v2/pages/",
+    "images": "/api/v2/images/",
+    "documents": "/api/v2/documents/",
+    "pages_상세": "/api/v2/pages/3/"
+  }
+}

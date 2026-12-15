@@ -1,0 +1,9 @@
+{
+  "bug": null,
+  "value": {
+    "status": 200,
+    "body": "legacy document body\n",
+    "content_type": "text/plain",
+    "첨부로_내려받기": true
+  }
+}

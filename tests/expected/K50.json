@@ -1,0 +1,35 @@
+{
+  "bug": null,
+  "value": {
+    "/old-breads": {
+      "슬래시_없이": [
+        301,
+        "/old-breads/"
+      ],
+      "슬래시_붙여": [
+        301,
+        "/breads/"
+      ]
+    },
+    "/old-menu": {
+      "슬래시_없이": [
+        301,
+        "/old-menu/"
+      ],
+      "슬래시_붙여": [
+        301,
+        "https://example.com/menu"
+      ]
+    },
+    "/old-nothing": {
+      "슬래시_없이": [
+        301,
+        "/old-nothing/"
+      ],
+      "슬래시_붙여": [
+        404,
+        null
+      ]
+    }
+  }
+}

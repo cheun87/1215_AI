@@ -1,0 +1,13 @@
+{
+  "bug": null,
+  "value": [
+    [
+      [
+        "us@example.com"
+      ],
+      "you@example.com",
+      "Contact message from Wagtail Demo site",
+      "Subject: Legacy subject\nYour Name: Legacy Person\nYour Email: person@example.com\nPurpose: Question\nBody: Legacy body text."
+    ]
+  ]
+}

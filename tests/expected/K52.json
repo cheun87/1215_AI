@@ -1,0 +1,48 @@
+{
+  "bug": null,
+  "value": {
+    "DEBUG_켬": {
+      "favicon": [
+        302,
+        "/static/img/bread-favicon.ico"
+      ],
+      "test404": [
+        200,
+        [
+          "The Wagtail Bakery",
+          "Toggle navigation",
+          "Breads",
+          "Locations",
+          "Blog",
+          "Gallery",
+          "Contact Us",
+          "About",
+          "Page not found",
+          "Sorry, this page could not be found.",
+          "Copyright The Wagtail Bakery , 2019. All rights reserved.",
+          "\"If you read a lot you're well read / If you eat a lot you're well bread.\""
+        ]
+      ],
+      "test500": [
+        200,
+        [
+          "Internal server error",
+          "Sorry, there seems to be an error. Please try again soon."
+        ]
+      ],
+      "정적_main.css": [
+        200,
+        "text/css"
+      ],
+      "미디어_이미지": [
+        200,
+        "image/jpeg"
+      ]
+    },
+    "DEBUG_끔": {
+      "favicon": 404,
+      "test404": 404,
+      "test500": 404
+    }
+  }
+}

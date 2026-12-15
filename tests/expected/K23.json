@@ -1,0 +1,254 @@
+{
+  "bug": null,
+  "value": {
+    "get_child_tags": [
+      "baking",
+      "dessert",
+      "fermentation",
+      "fire",
+      "grain",
+      "sandwich",
+      "soda",
+      "yeast"
+    ],
+    "화면": {
+      "text": [
+        "Blog",
+        "Welcome to our blog",
+        "baking",
+        "dessert",
+        "fermentation",
+        "fire",
+        "grain",
+        "sandwich",
+        "soda",
+        "yeast",
+        "Legacy searchable post 11",
+        "A searchable legacy post.",
+        "June 11, 2019 by",
+        "Legacy searchable post 10",
+        "A searchable legacy post.",
+        "June 10, 2019 by",
+        "Legacy searchable post 09",
+        "A searchable legacy post.",
+        "June 9, 2019 by",
+        "Legacy searchable post 08",
+        "A searchable legacy post.",
+        "June 8, 2019 by",
+        "Legacy searchable post 07",
+        "A searchable legacy post.",
+        "June 7, 2019 by",
+        "Legacy searchable post 06",
+        "A searchable legacy post.",
+        "June 6, 2019 by",
+        "Legacy searchable post 05",
+        "A searchable legacy post.",
+        "June 5, 2019 by",
+        "Legacy searchable post 04",
+        "A searchable legacy post.",
+        "June 4, 2019 by",
+        "Legacy searchable post 03",
+        "A searchable legacy post.",
+        "June 3, 2019 by",
+        "Legacy searchable post 02",
+        "A searchable legacy post.",
+        "June 2, 2019 by",
+        "Legacy searchable post 01",
+        "A searchable legacy post.",
+        "June 1, 2019 by",
+        "The Great Icelandic Baking Show",
+        "Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through …",
+        "March 21, 2019 by Lightnin' Hopkins",
+        "Desserts with Benefits",
+        "A Boston cream pie is a yellow butter cake that is filled with custard or …",
+        "Feb. 24, 2019 by Olivia Ava",
+        "Bread and Circuses",
+        "Baking is a method of cooking food that uses prolonged dry heat, normally in an …",
+        "Feb. 14, 2019 by Olivia Ava",
+        "The Joy of (Baking) Soda",
+        "During the early years of European settlement of the Americas, settlers and some groups of …",
+        "Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+        "The Greatest Thing Since Sliced Bread",
+        "Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to …",
+        "Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+        "Tracking Wild Yeast",
+        "Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal …",
+        "Jan. 12, 2019 by Roberta Johnson"
+      ],
+      "links": [
+        [
+          "baking",
+          "/blog/tags/baking"
+        ],
+        [
+          "dessert",
+          "/blog/tags/dessert"
+        ],
+        [
+          "fermentation",
+          "/blog/tags/fermentation"
+        ],
+        [
+          "fire",
+          "/blog/tags/fire"
+        ],
+        [
+          "grain",
+          "/blog/tags/grain"
+        ],
+        [
+          "sandwich",
+          "/blog/tags/sandwich"
+        ],
+        [
+          "soda",
+          "/blog/tags/soda"
+        ],
+        [
+          "yeast",
+          "/blog/tags/yeast"
+        ],
+        [
+          "Legacy searchable post 11 A searchable legacy post. June 11, 2019 by",
+          "/blog/legacy-searchable-post-11/"
+        ],
+        [
+          "Legacy searchable post 10 A searchable legacy post. June 10, 2019 by",
+          "/blog/legacy-searchable-post-10/"
+        ],
+        [
+          "Legacy searchable post 09 A searchable legacy post. June 9, 2019 by",
+          "/blog/legacy-searchable-post-09/"
+        ],
+        [
+          "Legacy searchable post 08 A searchable legacy post. June 8, 2019 by",
+          "/blog/legacy-searchable-post-08/"
+        ],
+        [
+          "Legacy searchable post 07 A searchable legacy post. June 7, 2019 by",
+          "/blog/legacy-searchable-post-07/"
+        ],
+        [
+          "Legacy searchable post 06 A searchable legacy post. June 6, 2019 by",
+          "/blog/legacy-searchable-post-06/"
+        ],
+        [
+          "Legacy searchable post 05 A searchable legacy post. June 5, 2019 by",
+          "/blog/legacy-searchable-post-05/"
+        ],
+        [
+          "Legacy searchable post 04 A searchable legacy post. June 4, 2019 by",
+          "/blog/legacy-searchable-post-04/"
+        ],
+        [
+          "Legacy searchable post 03 A searchable legacy post. June 3, 2019 by",
+          "/blog/legacy-searchable-post-03/"
+        ],
+        [
+          "Legacy searchable post 02 A searchable legacy post. June 2, 2019 by",
+          "/blog/legacy-searchable-post-02/"
+        ],
+        [
+          "Legacy searchable post 01 A searchable legacy post. June 1, 2019 by",
+          "/blog/legacy-searchable-post-01/"
+        ],
+        [
+          "The Great Icelandic Baking Show Nordic bread culture has existed in Denmark, Finland, Norway, and Sweden from prehistoric time through … March 21, 2019 by Lightnin' Hopkins",
+          "/blog/icelandic-baking/"
+        ],
+        [
+          "Desserts with Benefits A Boston cream pie is a yellow butter cake that is filled with custard or … Feb. 24, 2019 by Olivia Ava",
+          "/blog/desserts-benefits/"
+        ],
+        [
+          "Bread and Circuses Baking is a method of cooking food that uses prolonged dry heat, normally in an … Feb. 14, 2019 by Olivia Ava",
+          "/blog/bread-circuses/"
+        ],
+        [
+          "The Joy of (Baking) Soda During the early years of European settlement of the Americas, settlers and some groups of … Feb. 8, 2019 by Lightnin' Hopkins, Roberta Johnson",
+          "/blog/joy-baking-soda/"
+        ],
+        [
+          "The Greatest Thing Since Sliced Bread Sandwich bread (also referred to as sandwich loaf) is bread that is prepared specifically to … Feb. 2, 2019 by Roberta Johnson, Lightnin' Hopkins",
+          "/blog/sliced-bread/"
+        ],
+        [
+          "Tracking Wild Yeast Yeasts, with their single-celled growth habit, can be contrasted with molds, which grow hyphae. Fungal … Jan. 12, 2019 by Roberta Johnson",
+          "/blog/wild-yeast/"
+        ]
+      ],
+      "images": [
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "",
+          ""
+        ],
+        [
+          "Ølandshvedebrød",
+          "/media/images/Olandshvedebrod_6082070226.2e16d0ba.fill-850x450-c50.jpg"
+        ],
+        [
+          "Boston Cream Pie",
+          "/media/images/bostoncream.2e16d0ba.fill-850x450-c50.jpg"
+        ],
+        [
+          "Bedouins",
+          "/media/images/Bedouins_making_bread.2e16d0ba.fill-850x450-c50.jpg"
+        ],
+        [
+          "Baking Soda",
+          "/media/images/bakingsoda.2e16d0ba.fill-850x450-c50.jpg"
+        ],
+        [
+          "Sandwich Bread",
+          "/media/images/sliced.2e16d0ba.fill-850x450-c50.jpg"
+        ],
+        [
+          "Yeast",
+          "/media/images/yeast.2e16d0ba.fill-850x450-c50.jpg"
+        ]
+      ],
+      "fields": [],
+      "forms": []
+    }
+  }
+}

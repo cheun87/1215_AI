@@ -1,0 +1,42 @@
+{
+  "bug": null,
+  "value": {
+    "text": [
+      "Breads",
+      "Locations",
+      "Blog",
+      "Gallery",
+      "Contact Us",
+      "About"
+    ],
+    "links": [
+      [
+        "Breads",
+        "/breads/"
+      ],
+      [
+        "Locations",
+        "/locations/"
+      ],
+      [
+        "Blog",
+        "/blog/"
+      ],
+      [
+        "Gallery",
+        "/gallery/"
+      ],
+      [
+        "Contact Us",
+        "/contact-us/"
+      ],
+      [
+        "About",
+        "/about/"
+      ]
+    ],
+    "images": [],
+    "fields": [],
+    "forms": []
+  }
+}

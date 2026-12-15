@@ -1,0 +1,26 @@
+{
+  "bug": null,
+  "value": {
+    "text": [
+      "All blocks",
+      "Legacy heading",
+      "Legacy paragraph with bold text.",
+      "Legacy caption - Legacy attribution",
+      "Legacy quote text.",
+      "Legacy Author"
+    ],
+    "links": [],
+    "images": [
+      [
+        "Roberta Johnson",
+        "/media/images/roberta_johnson.width-500.jpg"
+      ],
+      [
+        "Roberta Johnson",
+        "/media/images/roberta_johnson.2e16d0ba.fill-600x600.jpg"
+      ]
+    ],
+    "fields": [],
+    "forms": []
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "bug": null,
+  "value": {
+    "wagtail_로그인": [
+      302,
+      "/admin/"
+    ],
+    "wagtail_대시보드": 200,
+    "wagtail_편집화면": [
+      200,
+      true
+    ],
+    "django_로그인": [
+      302,
+      "/django-admin/"
+    ],
+    "django_첫화면": [
+      200,
+      true
+    ]
+  }
+}

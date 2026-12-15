@@ -1,0 +1,53 @@
+{
+  "bug": null,
+  "value": {
+    "akranes": {
+      "월_07시": false,
+      "월_12시": true,
+      "월_18시정각": true,
+      "월_18시0분1초": false,
+      "토_12시": true,
+      "일_12시": false
+    },
+    "hofn": {
+      "월_07시": false,
+      "월_12시": true,
+      "월_18시정각": true,
+      "월_18시0분1초": false,
+      "토_12시": true,
+      "일_12시": false
+    },
+    "london": {
+      "월_07시": true,
+      "월_12시": true,
+      "월_18시정각": true,
+      "월_18시0분1초": true,
+      "토_12시": true,
+      "일_12시": true
+    },
+    "new-york": {
+      "월_07시": false,
+      "월_12시": true,
+      "월_18시정각": true,
+      "월_18시0분1초": false,
+      "토_12시": false,
+      "일_12시": false
+    },
+    "reykjavik": {
+      "월_07시": false,
+      "월_12시": true,
+      "월_18시정각": true,
+      "월_18시0분1초": false,
+      "토_12시": true,
+      "일_12시": false
+    },
+    "wellington": {
+      "월_07시": false,
+      "월_12시": true,
+      "월_18시정각": true,
+      "월_18시0분1초": false,
+      "토_12시": true,
+      "일_12시": false
+    }
+  }
+}

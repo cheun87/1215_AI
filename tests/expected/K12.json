@@ -1,0 +1,31 @@
+{
+  "bug": null,
+  "value": {
+    "404": {
+      "status": 404,
+      "화면": {
+        "text": [
+          "Page not found",
+          "Sorry, this page could not be found."
+        ],
+        "links": [],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    },
+    "500": {
+      "status": 500,
+      "화면": {
+        "text": [
+          "Internal server error",
+          "Sorry, there seems to be an error. Please try again soon."
+        ],
+        "links": [],
+        "images": [],
+        "fields": [],
+        "forms": []
+      }
+    }
+  }
+}

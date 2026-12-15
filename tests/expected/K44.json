@@ -1,0 +1,69 @@
+{
+  "bug": null,
+  "value": {
+    "헤더": {
+      "text": [
+        "The Wagtail Bakery",
+        "Toggle navigation",
+        "Breads",
+        "Locations",
+        "Blog",
+        "Gallery",
+        "Contact Us",
+        "About"
+      ],
+      "links": [
+        [
+          "The Wagtail Bakery",
+          "/"
+        ],
+        [
+          "",
+          "#"
+        ],
+        [
+          "Breads",
+          "/breads/"
+        ],
+        [
+          "Locations",
+          "/locations/"
+        ],
+        [
+          "Blog",
+          "/blog/"
+        ],
+        [
+          "Gallery",
+          "/gallery/"
+        ],
+        [
+          "Contact Us",
+          "/contact-us/"
+        ],
+        [
+          "About",
+          "/about/"
+        ]
+      ],
+      "images": [],
+      "fields": [
+        [
+          "input",
+          "text",
+          "Search the site"
+        ]
+      ],
+      "forms": [
+        [
+          "/search",
+          "get"
+        ]
+      ]
+    },
+    "슬래시_없는_주소": [
+      301,
+      "/search/?q=bread"
+    ]
+  }
+}

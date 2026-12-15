@@ -1,0 +1,51 @@
+{
+  "bug": null,
+  "value": {
+    "status": 200,
+    "화면": {
+      "text": [
+        "Bread and Circuses",
+        "The art of baking",
+        "Baking is a method of cooking food that uses prolonged dry heat, normally in an oven, but also in hot ashes, or on hot stones. The most common baked item is bread but many other types of foods are baked.",
+        "Olivia Ava",
+        "Feb. 14, 2019",
+        "Heat is gradually transferred \"from the surface of cakes, cookies, and breads to their centre. As heat travels through it transforms batters and doughs into baked goods with a firm dry crust and a softer centre\".[2] Baking can be combined with grilling to produce a hybrid barbecue variant by using both methods simultaneously, or one after the other. Baking is related to barbecuing because the concept of the masonry oven is similar to that of a smoke pit.",
+        "Soda Bread - Creative Commons",
+        "Because of historical social and familial roles, baking has traditionally been performed at home by women for domestic consumption and by men in bakeries and restaurants for local consumption. When production was industrialized, baking was automated by machines in large factories. The art of baking remains a fundamental skill and is important for nutrition, as baked goods, especially breads, are a common but important food, both from an economic and cultural point of view. A person who prepares baked goods as a profession is called a baker.",
+        "-",
+        "Tagged with:",
+        "yeast fire"
+      ],
+      "links": [
+        [
+          "baking",
+          "https://en.wikipedia.org/wiki/Baking"
+        ],
+        [
+          "yeast",
+          "/blog/tags/yeast"
+        ],
+        [
+          "fire",
+          "/blog/tags/fire"
+        ]
+      ],
+      "images": [
+        [
+          "Olivia Ava",
+          "/media/images/olivia_ava.2e16d0ba.fill-50x50-c100.jpg"
+        ],
+        [
+          "Soda Bread",
+          "/media/images/soda_bread.2e16d0ba.fill-600x600.jpg"
+        ],
+        [
+          "Breads 4",
+          "/media/images/breads4.2e16d0ba.fill-600x600.jpg"
+        ]
+      ],
+      "fields": [],
+      "forms": []
+    }
+  }
+}

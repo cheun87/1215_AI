@@ -1,0 +1,21 @@
+{
+  "bug": null,
+  "value": {
+    "홈_seo제목": {
+      "title": "Wagtail demo bakery Home",
+      "description": ""
+    },
+    "빵_설명있음": {
+      "title": "Wagtail demo bakery Anadama",
+      "description": "Legacy search description"
+    },
+    "매장": {
+      "title": "Wagtail demo bakery Hof",
+      "description": ""
+    },
+    "갤러리": {
+      "title": "Wagtail demo bakery Gallery",
+      "description": ""
+    }
+  }
+}

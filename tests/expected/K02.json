@@ -1,0 +1,60 @@
+{
+  "bug": null,
+  "value": {
+    "목록": {
+      "status": 200,
+      "json": {
+        "meta": {
+          "total_count": 37
+        },
+        "items": [
+          {
+            "id": 8,
+            "meta": {
+              "type": "wagtailimages.Image",
+              "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+              "tags": [],
+              "download_url": "/media/original_images/roberta_johnson.jpeg"
+            },
+            "title": "Roberta Johnson"
+          },
+          {
+            "id": 9,
+            "meta": {
+              "type": "wagtailimages.Image",
+              "detail_url": "http://127.0.0.1:8000/api/v2/images/9/",
+              "tags": [],
+              "download_url": "/media/original_images/breads1.jpg"
+            },
+            "title": "Breads 1"
+          },
+          {
+            "id": 10,
+            "meta": {
+              "type": "wagtailimages.Image",
+              "detail_url": "http://127.0.0.1:8000/api/v2/images/10/",
+              "tags": [],
+              "download_url": "/media/original_images/breads2.jpg"
+            },
+            "title": "Breads 2"
+          }
+        ]
+      }
+    },
+    "상세": {
+      "status": 200,
+      "json": {
+        "id": 8,
+        "meta": {
+          "type": "wagtailimages.Image",
+          "detail_url": "http://127.0.0.1:8000/api/v2/images/8/",
+          "tags": [],
+          "download_url": "/media/original_images/roberta_johnson.jpeg"
+        },
+        "title": "Roberta Johnson",
+        "width": 300,
+        "height": 282
+      }
+    }
+  }
+}

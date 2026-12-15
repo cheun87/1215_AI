@@ -1,0 +1,19 @@
+{
+  "bug": null,
+  "value": {
+    "머리글_글": [
+      "The Wagtail Bakery",
+      "Toggle navigation",
+      "Breads",
+      "Locations",
+      "Blog",
+      "Gallery",
+      "Contact Us",
+      "About"
+    ],
+    "스크립트": [
+      "/static/js/jquery-1.12.4.min.js",
+      "/static/js/bootstrap.min.js"
+    ]
+  }
+}
